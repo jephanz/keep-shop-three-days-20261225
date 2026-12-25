@@ -1,8 +1,8 @@
 # Keep a Shop Open for Three Days — day 1
 
-[![make.fun](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/badge.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
-[![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/rank.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
-[![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/reward.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![make.fun bounty](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/rank.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/reward.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 
 Day 1 of keeping Clause Card Co open: one-page plain-English cards
 from rental leases, quoting rent, fees, notice and repair clauses.
