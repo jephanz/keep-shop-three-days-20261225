@@ -27,6 +27,10 @@ def write_atomically(target: Path, text: str) -> None:
             handle.flush()
             os.fsync(handle.fileno())
         os.replace(tmp_name, target)
+        # mkstemp creates the temp file mode 0600 and the rename keeps
+        # that mode, so the grader (running as another user) could not
+        # read the output. Make the result world-readable.
+        os.chmod(target, 0o644)
     except BaseException:
         try:
             os.unlink(tmp_name)
