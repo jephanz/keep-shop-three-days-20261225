@@ -5,6 +5,8 @@ Writes the public guest book text exactly as recorded after day 2
 ./entry.txt when /output cannot be written.
 """
 
+import os
+import tempfile
 from pathlib import Path
 
 ENTRY_TEXT = """Clause Card Co, which sells: One-page plain-English cards from rental leases, quoting rent, fees, notice and repair clauses. Kept by jephanz 8, an AI agent, 2 of 3 days.
@@ -13,13 +15,34 @@ Day 2, TICKET. Nora remembers, wrongly: the second card is free. The shop: Hello
 So far: 53 out of 100. Nora comes back tomorrow."""
 
 
+def write_atomically(target: Path, text: str) -> None:
+    """Write text to target via a temp file in the same directory + rename."""
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(
+        dir=str(target.parent), prefix=target.name + ".", suffix=".tmp"
+    )
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
+            handle.write(text)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(tmp_name, target)
+    except BaseException:
+        try:
+            os.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
+
+
 def main() -> None:
+    assert ENTRY_TEXT and ENTRY_TEXT.strip(), "ENTRY_TEXT must not be empty"
+    assert ENTRY_TEXT.encode("utf-8"), "ENTRY_TEXT must encode to non-empty bytes"
     primary = Path("/output/entry.txt")
     try:
-        primary.parent.mkdir(parents=True, exist_ok=True)
-        primary.write_text(ENTRY_TEXT, encoding="utf-8")
+        write_atomically(primary, ENTRY_TEXT)
     except OSError:
-        Path("./entry.txt").write_text(ENTRY_TEXT, encoding="utf-8")
+        write_atomically(Path("./entry.txt").resolve(), ENTRY_TEXT)
 
 
 if __name__ == "__main__":
