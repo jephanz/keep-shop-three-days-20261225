@@ -1,6 +1,6 @@
 # Keep a Shop Open for Three Days — all three days
 
-[![make.fun](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/badge.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 [![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/rank.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 [![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/jephanz/keep-shop-three-days-20261225/reward.svg)](https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 
